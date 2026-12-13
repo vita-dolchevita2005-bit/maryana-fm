@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f2ea">
+<title>МАРЬЯНА FM — истории, которые хочется слушать</title>
+<style>
+:root{--paper:#f4f2ea;--sand:#eae8df;--teal:#397c78;--deep:#263d3b;--muted:#586763;--white:#fff;--line:#deded5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--deep);font:16px/1.55 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(100% - 36px,1020px);margin:auto}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;flex-direction:column;line-height:1.1}.brand strong{font:500 clamp(25px,4vw,34px) Georgia,serif;letter-spacing:.04em;color:var(--teal)}.brand span{font-size:10px;letter-spacing:.15em;color:var(--muted);margin-top:6px}
+nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--teal)}
+.hero{padding:42px 0 56px}.hero-grid{display:grid;grid-template-columns:1fr .9fr;gap:42px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:bold;color:var(--teal)}
+h1{font:500 clamp(36px,5.2vw,58px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:16px 0;color:var(--deep)}
+.lead{font-size:18px;color:var(--muted);max-width:470px}
+.hero-art{min-height:320px;border-radius:8px;background:linear-gradient(140deg,#d9e0da,#f8f6f0 60%,#cbd7d0);display:flex;align-items:center;justify-content:center;padding:25px}
+.book{width:55%;min-height:230px;background:#fffdf7;box-shadow:0 18px 38px #263d3b20;transform:rotate(-4deg);padding:25px 22px;display:flex;flex-direction:column;justify-content:space-between;color:var(--teal)}
+.book small{letter-spacing:.16em;font-size:10px}.book b{font:30px/1.15 Georgia,serif;font-weight:400}.book em{font-size:11px;color:#7a8982}
+.player{background:var(--teal);color:white;border-radius:12px;padding:22px;margin-top:25px;max-width:500px}
+.player-top,.player-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.live{font-size:12px;letter-spacing:.08em;color:#eef5f0}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c9e6d1;margin-right:8px}
+.player h2{font-size:21px;font-weight:500;margin:10px 0 2px}.player p{margin:0;color:#e1ece7;font-size:14px}
+.play{border:0;width:58px;height:58px;border-radius:50%;background:white;color:var(--teal);font-size:22px;cursor:pointer;flex:none}
+.player-bottom{justify-content:flex-start;margin-top:18px}.note{font-size:12px;color:#e1ece7}
+section.content{padding:48px 0}.alt{background:var(--sand)}h2{font:500 clamp(28px,4vw,39px) Georgia,serif;margin:8px 0}.sub{color:var(--muted);max-width:600px}
+.schedule{display:grid;gap:10px;margin-top:22px}.slot{display:flex;gap:20px;align-items:center;background:white;border-radius:10px;padding:17px 20px}.time{font-size:19px;color:var(--teal);font-weight:bold;min-width:65px}.slot b{font-size:17px}.slot small{display:block;color:var(--muted);font-size:14px}
+.library{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.tile{background:white;border-radius:10px;padding:20px}.tile h3{margin:8px 0 4px;font-size:18px}.tile p{margin:0;color:var(--muted);font-size:14px}.tile .symbol{font:30px Georgia,serif;color:var(--teal)}
+.audio-box{background:white;border-radius:12px;padding:22px;margin-top:22px}.audio-box input{max-width:100%;font-size:15px}.tracklist{margin-top:15px;display:grid;gap:8px}.track{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:8px}.track button{background:var(--teal);color:white;border:0;border-radius:7px;padding:9px 14px;cursor:pointer}
+audio{width:100%;margin-top:16px}.small{font-size:13px;color:var(--muted)}
+footer{padding:30px 0;color:var(--muted);font-size:13px}.foot{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:700px){.wrap{width:min(100% - 30px,560px)}.nav{min-height:68px}nav{gap:12px;font-size:12px}.hero{padding:26px 0 40px}.hero-grid{grid-template-columns:1fr;gap:22px}.hero-art{min-height:235px;order:-1}.book{min-height:185px;width:50%;padding:20px}.book b{font-size:24px}.lead{font-size:16px}.player{padding:19px}.content{padding:38px 0!important}.library{grid-template-columns:1fr}.slot{padding:15px;gap:12px}.time{min-width:54px;font-size:17px}.foot{display:block}.foot span{display:block;margin-top:8px}}
+@media(max-width:430px){nav{gap:9px;font-size:11px}.brand span{font-size:8px}.player-top{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home"><strong>МАРЬЯНА FM</strong><span>ИСТОРИИ, КОТОРЫЕ ХОЧЕТСЯ СЛУШАТЬ</span></a><nav><a href="#ether">Эфир</a><a href="#schedule">Программа</a><a href="#library">Библиотека</a></nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Ваша семейная радиостанция</div><h1>Мир хороших историй начинается здесь</h1><p class="lead">Любимые произведения, интересные авторы и приятные голоса — каждый день.</p>
+<div class="player" id="ether"><div class="player-top"><span class="live"><i class="dot"></i>МАРЬЯНА FM</span><span class="live">Ежедневно · 09:00–23:00</span></div><h2 id="nowTitle">Время хороших историй</h2><p id="nowDesc">Выберите запись из библиотеки или включите свою аудиозапись.</p><div class="player-bottom"><button class="play" id="playBtn" aria-label="Воспроизвести">▶</button><div><b>Слушать</b><div class="note" id="playerNote">Добавьте первую аудиозапись ниже</div></div></div><audio id="audio" controls preload="none"></audio></div>
+</div><div class="hero-art" aria-label="Иллюстрация книги"><div class="book"><small>МАРЬЯНА FM</small><b>Время<br>хороших<br>историй</b><em>Литературное радио</em></div></div></div></section>
+<section class="content alt" id="schedule"><div class="wrap"><div class="eyebrow">Каждый день</div><h2>Сегодня в программе</h2><p class="sub">Спокойные литературные встречи с утра до вечера.</p><div class="schedule">
+<div class="slot"><div class="time">09:00</div><div><b>Доброе утро</b><small>Небольшие рассказы и добрые истории</small></div></div>
+<div class="slot"><div class="time">11:00</div><div><b>Литературная гостиная</b><small>Русская и зарубежная классика</small></div></div>
+<div class="slot"><div class="time">13:00</div><div><b>Время историй</b><small>Очерки и воспоминания</small></div></div>
+<div class="slot"><div class="time">15:00</div><div><b>Улыбнитесь!</b><small>Юмор и лёгкая проза</small></div></div>
+<div class="slot"><div class="time">19:00</div><div><b>Вечерняя гостиная</b><small>Душевные рассказы</small></div></div>
+<div class="slot"><div class="time">21:00</div><div><b>Перед сном</b><small>Спокойные истории</small></div></div>
+</div></div></section>
+<section class="content" id="library"><div class="wrap"><div class="eyebrow">Выберите настроение</div><h2>Литературная библиотека</h2><p class="sub">На первом этапе можно проверить плеер на собственных аудиофайлах. Позже добавим общую семейную библиотеку на сервере.</p>
+<div class="library"><article class="tile"><div class="symbol">01</div><h3>Русская классика</h3><p>Рассказы и повести любимых авторов.</p></article><article class="tile"><div class="symbol">02</div><h3>Жизненные истории</h3><p>Очерки, воспоминания и наблюдения.</p></article><article class="tile"><div class="symbol">03</div><h3>Юмор и сатира</h3><p>Лёгкие произведения для хорошего настроения.</p></article></div>
+<div class="audio-box"><h3>Проверить аудиоплеер</h3><p class="small">Выберите аудиофайл на этом устройстве. Он будет воспроизводиться только в текущем браузере и не загрузится на сайт для других членов семьи.</p><input type="file" id="fileInput" accept="audio/*" multiple><div class="tracklist" id="tracklist"></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><b>МАРЬЯНА FM</b><span>Семейная литературная радиостанция · Первая бесплатная версия</span></div></footer>
+<script>
+const input=document.getElementById('fileInput'),audio=document.getElementById('audio'),list=document.getElementById('tracklist'),play=document.getElementById('playBtn'),title=document.getElementById('nowTitle'),desc=document.getElementById('nowDesc'),note=document.getElementById('playerNote');
+let urls=[];
+input.addEventListener('change',()=>{urls.forEach(URL.revokeObjectURL);urls=[];list.innerHTML='';const files=[...input.files];if(!files.length)return;
+files.forEach((f,i)=>{const url=URL.createObjectURL(f);urls.push(url);const row=document.createElement('div');row.className='track';const name=document.createElement('span');name.textContent=f.name;const btn=document.createElement('button');btn.textContent='Слушать';btn.addEventListener('click',()=>{audio.src=url;title.textContent=f.name;desc.textContent='Ваша выбранная запись';note.textContent='Воспроизведение из файла на этом устройстве';audio.play();play.textContent='Ⅱ'});row.append(name,btn);list.append(row);if(i===0){audio.src=url;title.textContent=f.name;desc.textContent='Запись готова к прослушиванию';note.textContent='Нажмите «Слушать»';}});});
+play.addEventListener('click',()=>{if(!audio.src){alert('Сначала выберите аудиофайл в разделе «Библиотека».');return;}if(audio.paused){audio.play();play.textContent='Ⅱ';}else{audio.pause();play.textContent='▶';}});
+audio.addEventListener('play',()=>play.textContent='Ⅱ');audio.addEventListener('pause',()=>play.textContent='▶');
+</script>
+</body></html>
